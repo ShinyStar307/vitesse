@@ -1,80 +1,116 @@
-<p align="center">
-<img src="https://user-images.githubusercontent.com/11247099/140462375-7b7ac4db-35b7-453c-8a05-13d8d20282c4.png" alt="Vitesse" width="600"/>
-</p>
+# Vitesse Nuxt
 
-<h2 align="center">
-<a href="https://github.com/antfu/vitesse">Vitesse</a> for Nuxt 4
-</h2><br>
-
-<p align="center">
-<br>
-<a href="https://vitesse-nuxt3.netlify.app/">🖥 Online Preview</a>
-<br><br>
-<a href="https://stackblitz.com/github/antfu/vitesse-nuxt"><img src="https://developer.stackblitz.com/img/open_in_stackblitz.svg" alt="Open in StackBlitz" /></a>
-</p>
+A modern Nuxt.js application built with Vitesse, featuring TypeScript, UnoCSS, Pinia, and PWA support.
 
 ## Features
 
-- 💚 [Nuxt 4](https://nuxt.com/) - SSR, ESR, File-based routing, components auto importing, modules, etc.
+- ⚡ [Nuxt 3](https://nuxt.com/) - The Vue.js framework for building web applications
+- 🎨 [UnoCSS](https://unocss.dev/) - The instant atomic CSS engine
+- 🍍 [Pinia](https://pinia.vuejs.org/) - Intuitive state management for Vue.js
+- 🔥 [VueUse](https://vueuse.org/) - Collection of essential Vue composition utilities
+- 📱 [PWA](https://vite-pwa-org.github.io/) - Progressive Web App support
+- 🌙 [Color Mode](https://color-mode.nuxtjs.org/) - Dark and Light mode
+- 📦 [TypeScript](https://www.typescriptlang.org/) - Type-safe JavaScript
+- 🔧 [ESLint](https://eslint.org/) - Code linting and formatting
 
-- ⚡️ Vite - Instant HMR.
+## Quick Start
 
-- 🎨 [UnoCSS](https://github.com/unocss/unocss) - The instant on-demand atomic CSS engine.
+### Prerequisites
 
-- 😃 Use icons from any icon sets in Pure CSS, powered by [UnoCSS](https://github.com/unocss/unocss).
+- Node.js 18+
+- pnpm (recommended) or npm
 
-- 🔥 The `<script setup>` syntax.
-
-- 🍍 [State Management via Pinia](https://github.com/vuejs/pinia), see [./app/composables/user.ts](./app/composables/user.ts).
-
-- 📑 [Layout system](./app/layouts).
-
-- 📥 APIs auto importing - for Composition API, VueUse and custom composables.
-
-- 🏎 Zero-config cloud functions and deploy.
-
-- 🦾 TypeScript, of course.
-
-- 📲 [PWA](https://github.com/vite-pwa/nuxt) with offline support and auto-update behavior.
-
-## Plugins
-
-### Nuxt Modules
-
-- [VueUse](https://github.com/vueuse/vueuse) - collection of useful composition APIs.
-- [ColorMode](https://github.com/nuxt-modules/color-mode) - dark and Light mode with auto detection made easy with Nuxt.
-- [UnoCSS](https://github.com/unocss/unocss) - the instant on-demand atomic CSS engine.
-- [Pinia](https://github.com/vuejs/pinia) - intuitive, type safe, light and flexible Store for Vue.
-- [VitePWA](https://github.com/vite-pwa/nuxt) - zero-config PWA Plugin for Nuxt 4.
-- [DevTools](https://github.com/nuxt/devtools) - unleash Nuxt Developer Experience.
-
-## IDE
-
-We recommend using [VS Code](https://code.visualstudio.com/) with [Volar](https://github.com/johnsoncodehk/volar) to get the best experience (You might want to disable [Vetur](https://vuejs.github.io/vetur/) if you have it).
-
-## Variations
-
-- [vitesse](https://github.com/antfu/vitesse) - Opinionated Vite Starter Template
-- [vitesse-lite](https://github.com/antfu/vitesse-lite) - Lightweight version of Vitesse
-- [vitesse-nuxt-bridge](https://github.com/antfu/vitesse-nuxt-bridge) - Vitesse for Nuxt 2 with Bridge
-- [vitesse-webext](https://github.com/antfu/vitesse-webext) - WebExtension Vite starter template
-
-## Try it now!
-
-### Online
-
-<a href="https://stackblitz.com/github/antfu/vitesse-nuxt"><img src="https://developer.stackblitz.com/img/open_in_stackblitz.svg" alt=""></a>
-
-### GitHub Template
-
-[Create a repo from this template on GitHub](https://github.com/antfu/vitesse-nuxt/generate).
-
-### Clone to local
-
-If you prefer to do it manually with the cleaner git history
+### Installation
 
 ```bash
-npx degit antfu/vitesse-nuxt my-nuxt-app
-cd my-nuxt-app
-pnpm i # If you don't have pnpm installed, run: npm install -g pnpm
+# Clone the repository
+git clone <repository-url>
+cd vitesse-nuxt
+
+# Install dependencies
+pnpm install
+
+# Start development server
+pnpm dev
+
+# Or with PWA support
+pnpm dev:pwa
 ```
+
+### Build for Production
+
+```bash
+# Build the application
+pnpm build
+
+# Generate static site
+pnpm generate
+
+# Preview the build
+pnpm preview
+```
+
+## Project Structure
+
+```
+├── app/
+│   ├── components/     # Vue components
+│   ├── composables/    # Vue composables
+│   ├── config/         # Configuration files
+│   ├── constants/      # Application constants
+│   ├── layouts/        # Layout components
+│   ├── pages/          # Page components (file-based routing)
+│   └── app.vue         # Root component
+├── public/             # Static assets
+├── server/
+│   └── api/            # Server API routes
+├── nuxt.config.ts      # Nuxt configuration
+├── uno.config.ts       # UnoCSS configuration
+├── tsconfig.json       # TypeScript configuration
+└── package.json        # Dependencies and scripts
+```
+
+## Development
+
+### Available Scripts
+
+- `pnpm dev` - Start development server
+- `pnpm dev:pwa` - Start development server with PWA support
+- `pnpm build` - Build for production
+- `pnpm generate` - Generate static site
+- `pnpm preview` - Preview production build
+- `pnpm start` - Start production server
+- `pnpm start:generate` - Serve generated static site
+- `pnpm lint` - Run ESLint
+- `pnpm typecheck` - Run TypeScript type checking
+- `pnpm prepare` - Prepare Nuxt (run automatically after install)
+
+### Code Quality
+
+This project uses ESLint for code linting and formatting. Run `pnpm lint` to check your code.
+
+### TypeScript
+
+The project is fully typed with TypeScript. Run `pnpm typecheck` to validate types.
+
+## Deployment
+
+### Netlify
+
+The project includes a `netlify.toml` configuration for easy deployment on Netlify.
+
+### Docker
+
+A `Dockerfile` is provided for containerized deployment.
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Run tests and linting
+5. Submit a pull request
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
